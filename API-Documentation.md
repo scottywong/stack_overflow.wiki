@@ -1,14 +1,14 @@
 ### /user/login
-> * POST credentials for authentication
+- * POST credentials for authentication
 
 ### /user/signup
-> * POST create new user
+- * POST create new user
 
 ### /user/logout
-> * DELETE user session
+- * DELETE user session
 
 ### /user/questions
-> * GET my questions
+- * GET my questions
 
 Response Code: 200
 
