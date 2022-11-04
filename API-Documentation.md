@@ -38,30 +38,30 @@ last_update_on: 2022-12-12
 
 
 ### /user/answers
-> * GET my answers
+* GET my answers
 
 ### /questions
-> * GET all questions
-> * POST a new question
+* GET all questions
+* POST a new question
 
 ### /questions/questionId
-> * GET a specific question and it's associated answers, cumulative votes, and comments
-> * PUT to update a specific question
-> * DELETE a specific question
+* GET a specific question and it's associated answers, cumulative votes, and comments
+* PUT to update a specific question
+* DELETE a specific question
 
 ### /answers
-> * POST a new answer
+* POST a new answer
 
 ### /answers/answerId
-> * PUT to update a specific answer
-> * DELETE a specific answer
+* PUT to update a specific answer
+* DELETE a specific answer
 
 ### /comments
-> * POST a new comment
+* POST a new comment
 
 ### /comments/commentId
-> * PUT to update a specific comment
-> * DELETE a specific comment
+* PUT to update a specific comment
+* DELETE a specific comment
 
 ### /answers/answerId/votes
-> * POST a vote direction for a specific user on a specific answer
+* POST a vote direction for a specific user on a specific answer
