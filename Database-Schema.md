@@ -1,1 +1,1 @@
-![Boolean Bullies Project - StackOverflow, Online Whiteboard for Visual Collaboration 2022-11-05 at 9 10 00 AM](https://user-images.githubusercontent.com/12021336/200129304-626fdad9-6977-4ef4-a896-b43a17e3d6fd.jpg))
+![Boolean Bullies Project - StackOverflow, Online Whiteboard for Visual Collaboration 2022-11-05 at 9 10 00 AM](https://user-images.githubusercontent.com/12021336/200129304-626fdad9-6977-4ef4-a896-b43a17e3d6fd.jpg)
