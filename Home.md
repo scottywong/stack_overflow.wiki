@@ -1,1 +1,2 @@
-Welcome to the python-starter wiki!
+
+Stack Overflow is a question and answer website for professional and enthusiast programmers.
